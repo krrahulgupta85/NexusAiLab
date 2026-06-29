@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexis Engineering | Enterprise Software Development & Architecture</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; 
+        }
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased overflow-x-hidden">
+
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center shadow-lg shadow-blue-600/20">
+                    <span class="heading-font font-bold text-white text-xl">N</span>
+                </div>
+                <span class="heading-font font-bold text-white text-xl tracking-wide">Nexis<span class="text-blue-400">Engineering</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+                <a href="#expertise" class="hover:text-blue-400 transition-colors">Core Expertise</a>
+                <a href="#solution-architect" class="hover:text-blue-400 transition-colors">Interactive Scoping</a>
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-lg font-semibold transition-all shadow-md shadow-blue-600/20">Book Consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="relative pt-40 pb-20 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[150px] pointer-events-none"></div>
+        
+        <div class="lg:col-span-7 space-y-6 z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-blue-400 uppercase tracking-wider">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Client-Centric Engineering
+            </div>
+            <h1 class="heading-font text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.1]">
+                Scalable Backend Systems for <span class="text-blue-400">Ambitious Clients.</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-xl leading-relaxed">
+                We partner with enterprises to architect, develop, and optimize mission-critical software. From complex database performance tuning to robust background processing, we build systems designed to scale.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+                <a href="#solution-architect" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-lg transition-all shadow-lg shadow-blue-600/20">Scope Your Project</a>
+                <a href="#expertise" class="border border-slate-700 hover:border-slate-500 text-white font-medium px-6 py-3.5 rounded-lg transition-all">View Technical Stack</a>
+            </div>
+        </div>
+        
+        <div class="lg:col-span-5 z-10 w-full">
+            <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-2xl">
+                <div class="bg-slate-950 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                        <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                    </div>
+                    <span class="text-xs font-mono text-slate-500 tracking-wider">Startup.cs - Architecture Setup</span>
+                </div>
+                <div class="p-6 font-mono text-xs sm:text-sm text-slate-300 overflow-x-auto leading-relaxed whitespace-pre">
+<span class="text-blue-400">public void</span> <span class="text-emerald-400">ConfigureServices</span>(IServiceCollection services)
+{
+    <span class="text-slate-500">// 1. Configure High-Performance Caching</span>
+    services.AddStackExchangeRedisCache(options => 
+    {
+        options.Configuration = Configuration[<span class="text-amber-300">"Redis:Connection"</span>];
+    });
+
+    <span class="text-slate-500">// 2. Distributed Background Processing</span>
+    services.AddHangfire(config => config
+        .UseSqlServerStorage(Configuration[<span class="text-amber-300">"MainDB"</span>]));
+
+    <span class="text-slate-500">// 3. Automated Maintenance Jobs</span>
+    RecurringJob.AddOrUpdate<IDatabaseMaintenance>(
+        <span class="text-amber-300">"daily-record-purge"</span>,
+        job => job.ExecuteClientPurgeAsync(),
+        Cron.Daily);
+}</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-slate-800 bg-slate-900/30 py-10 mt-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-8">Architecting Solutions Trusted By</p>
+            <div class="flex flex-wrap justify-center items-center gap-x-16 gap-y-8 opacity-60">
+                <span class="heading-font text-2xl font-bold text-slate-400 hover:text-white transition-colors cursor-default">[Client Name 1]</span>
+                <span class="heading-font text-2xl font-bold text-slate-400 hover:text-white transition-colors cursor-default">[Client Name 2]</span>
+                <span class="heading-font text-2xl font-bold text-slate-400 hover:text-white transition-colors cursor-default">[Client Name 3]</span>
+                <span class="heading-font text-2xl font-bold text-slate-400 hover:text-white transition-colors cursor-default">[Client Name 4]</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-blue-400 uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-blue-500"></span> Leadership
+                </div>
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-white">Engineering from the Data Layer Up.</h2>
+                <p class="text-slate-400 leading-relaxed">
+                    Nexis Engineering is led by Rahul Kumar Gupta, a Software Architect focused heavily on deep-tier backend systems, .NET enterprise frameworks, and high-performance SQL Server optimization.
+                </p>
+                <p class="text-slate-400 leading-relaxed">
+                    We believe that a beautiful frontend is useless if the backend cannot scale under pressure. Drawing on extensive experience in architecting automated database maintenance solutions, asynchronous task pipelines, and resilient system interactions, we partner with ambitious enterprises to eliminate their most complex technical bottlenecks and build scalable foundations.
+                </p>
+                
+                <div class="flex items-center gap-4 pt-6 border-t border-slate-800 mt-6">
+                    <div class="w-14 h-14 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-white font-bold text-xl shadow-inner">
+                        R
+                    </div>
+                    <div>
+                        <div class="text-white font-bold tracking-wide">Rahul Kumar Gupta</div>
+                        <div class="text-xs text-blue-400 uppercase tracking-wider mt-1">Lead Architect & Founder</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8 relative overflow-hidden min-h-[400px] flex items-center justify-center shadow-xl">
+                <div class="absolute inset-0" style="background-image: linear-gradient(#1e293b 1px, transparent 1px), linear-gradient(90deg, #1e293b 1px, transparent 1px); background-size: 40px 40px; opacity: 0.3;"></div>
+                
+                <div class="relative z-10 flex flex-col gap-6 items-center w-full max-w-sm">
+                    <div class="w-full bg-slate-950 border border-slate-700 rounded-lg p-4 flex items-center justify-between shadow-lg">
+                        <span class="text-xs font-mono text-emerald-400">Client Application Layer</span>
+                        <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>
+                    </div>
+                    <div class="w-1 h-8 bg-gradient-to-b from-emerald-400 to-blue-500"></div>
+                    <div class="w-full bg-blue-900/20 border border-blue-500/50 rounded-lg p-4 flex items-center justify-between shadow-lg backdrop-blur-sm">
+                        <span class="text-xs font-mono text-blue-300">.NET Core Microservices API</span>
+                        <div class="flex gap-1">
+                            <span class="w-1.5 h-1.5 bg-blue-400 rounded-full"></span>
+                            <span class="w-1.5 h-1.5 bg-blue-400 rounded-full"></span>
+                            <span class="w-1.5 h-1.5 bg-blue-400 rounded-full"></span>
+                        </div>
+                    </div>
+                    <div class="w-1 h-8 bg-gradient-to-b from-blue-500 to-purple-500"></div>
+                    <div class="w-full bg-slate-950 border border-slate-700 rounded-lg p-4 flex items-center justify-between shadow-lg">
+                        <span class="text-xs font-mono text-purple-400">SQL Server + Redis Cache</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-purple-400"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" /></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="py-24 border-t border-slate-800 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-white">Engineering Excellence</h2>
+                <p class="text-slate-400">We don't just write code; we solve architectural bottlenecks. Our expertise lies in deep-tier backend systems that ensure your frontend experiences remain lightning fast.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-slate-800/40 border border-slate-700 hover:border-blue-500/50 transition-all group">
+                    <h3 class="heading-font text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">Robust .NET Architectures</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        We build highly scalable microservices and monolithic architectures using modern .NET frameworks. Our systems are designed for maintainability, utilizing strict Architectural Decision Records (ADRs).
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-800/40 border border-slate-700 hover:border-blue-500/50 transition-all group">
+                    <h3 class="heading-font text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">Advanced Database Tuning</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        SQL Server optimization is our specialty. From automated record purging algorithms to implementing system versioning and deep indexing, we eliminate database deadlocks and reduce query latency.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-800/40 border border-slate-700 hover:border-blue-500/50 transition-all group">
+                    <h3 class="heading-font text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">Asynchronous Processing</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        We decouple heavy computational tasks from your user experience. By leveraging Hangfire for background jobs and Redis for distributed caching, your platform remains responsive under massive concurrent loads.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution-architect" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <h2 class="heading-font text-3xl font-bold text-white">Interactive Architecture Scoping</h2>
+            <p class="text-slate-400 text-sm">Select your current system bottleneck to see our recommended technical approach and standard integration pathway.</p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12 min-h-[400px]">
+            <div class="md:col-span-5 p-6 bg-slate-800/50 border-r border-slate-700 flex flex-col justify-center gap-6">
+                <div class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Identify Core Challenge</label>
+                        <select id="challengeSelect" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-blue-500">
+                            <option value="data_growth">Rapid Data Growth & Storage Costs</option>
+                            <option value="api_latency">High API Latency Under Load</option>
+                            <option value="job_failures">Background Task/Email Failures</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="generateSolution()" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3.5 px-4 rounded-lg transition-all shadow-md shadow-blue-600/20 tracking-wide text-sm">
+                    Generate Solution Blueprint
+                </button>
+            </div>
+
+            <div class="md:col-span-7 p-8 flex flex-col justify-center gap-6 font-mono text-sm">
+                <div class="space-y-6" id="solutionOutput">
+                    <div class="text-slate-500 italic text-center mt-10">Awaiting client parameters to generate architectural blueprint...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900/80 border-t border-slate-800">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center space-y-3 mb-10">
+                <h2 class="heading-font text-3xl font-bold text-white">Let's Build It Right.</h2>
+                <p class="text-slate-400">Fill out the form below to schedule a technical discovery call with our lead architects.</p>
+            </div>
+            
+            <form onsubmit="handleFormSubmit(event)" class="space-y-6 bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Full Name</label>
+                        <input type="text" required class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Work Email</label>
+                        <input type="email" required class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Project Overview</label>
+                    <textarea rows="4" placeholder="Tell us about your current stack and the problems you are trying to solve..." class="w-full bg-slate-900 border border-slate-700 focus:border-blue-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors placeholder:text-slate-600"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-lg transition-all shadow-lg shadow-blue-600/20 tracking-wide cursor-pointer">
+                    Request Technical Consultation
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500 bg-[#0f172a]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <span class="heading-font font-bold">Nexis<span class="text-blue-500">Engineering</span> &copy; 2026.</span>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-slate-300">Client Confidentiality</a>
+                <a href="#" class="hover:text-slate-300">Service Level Agreements</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const solutions = {
+            data_growth: {
+                title: "Automated Data Lifecycle Strategy",
+                tech: "SQL Server System Versioning & Custom Purge Jobs",
+                desc: "We engineer a customizable database maintenance pipeline. Historical data is cleanly partitioned using system-versioned temporal tables, and a configurable background job safely purges or archives legacy records based on strict client parameters without locking the main tables.",
+                timeline: "Sprint 1: Schema Audit | Sprint 2: Scripting & Staging | Sprint 3: Prod Deployment"
+            },
+            api_latency: {
+                title: "Distributed Caching Implementation",
+                tech: ".NET Core Middleware + Redis Cache",
+                desc: "To eliminate database deadlocks during high traffic, we implement a robust Data Access Layer (DAL) caching strategy. Frequently requested structural data is intercepted and served via Redis in sub-milliseconds, drastically reducing SQL Server compute overhead.",
+                timeline: "Sprint 1: Profiling | Sprint 2: Redis Integration | Sprint 3: Load Testing & Tuning"
+            },
+            job_failures: {
+                title: "Resilient Background Job Processing",
+                tech: "Hangfire + Persistent SQL Storage",
+                desc: "We replace brittle in-memory tasks with a highly reliable Hangfire dashboard configuration. Failed tasks are automatically retried, and long-running operations (like bulk emails or report generation) are decoupled from the web thread, ensuring zero frontend timeouts.",
+                timeline: "Sprint 1: Queue Architecture | Sprint 2: Hangfire Setup | Sprint 3: Dashboard Monitoring"
+            }
+        };
+
+        function generateSolution() {
+            const challenge = document.getElementById('challengeSelect').value;
+            const data = solutions[challenge];
+            const outputDiv = document.getElementById('solutionOutput');
+            
+            outputDiv.innerHTML = `
+                <div class="animate-pulse flex space-x-4">
+                    <div class="flex-1 space-y-4 py-1">
+                        <div class="h-4 bg-slate-700 rounded w-3/4"></div>
+                        <div class="space-y-2">
+                            <div class="h-4 bg-slate-700 rounded"></div>
+                            <div class="h-4 bg-slate-700 rounded w-5/6"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            setTimeout(() => {
+                outputDiv.innerHTML = `
+                    <div class="border-l-2 border-emerald-500 pl-4 mb-6">
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Proposed Architecture</div>
+                        <div class="text-lg font-bold text-emerald-400">${data.title}</div>
+                    </div>
+                    <div class="border-l-2 border-blue-500 pl-4 mb-6">
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Recommended Tech Stack</div>
+                        <div class="text-white">${data.tech}</div>
+                    </div>
+                    <div class="border-l-2 border-slate-600 pl-4 mb-6">
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Execution Strategy</div>
+                        <div class="text-slate-400 leading-relaxed">${data.desc}</div>
+                    </div>
+                    <div class="bg-slate-950 p-3 rounded-lg border border-slate-800 text-xs text-blue-300">
+                        <span class="font-bold">Estimated Pathway:</span> ${data.timeline}
+                    </div>
+                `;
+            }, 600);
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert("Your architectural inquiry has been submitted. A Lead Engineer will contact you within 24 hours.");
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

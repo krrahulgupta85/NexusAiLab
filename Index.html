@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexisAiLab | Enterprise AI, RAG Systems & IT Consultancy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #060b13;
+        }
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="text-slate-300 antialiased overflow-x-hidden">
+
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#060b13]/80 backdrop-blur-md border-b border-slate-800/60">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-indigo-600 to-cyan-400 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    <span class="heading-font font-bold text-white text-xl">N</span>
+                </div>
+                <span class="heading-font font-bold text-white text-xl tracking-wide">Nexis<span class="text-cyan-400">AiLab</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+                <a href="#services" class="hover:text-cyan-400 transition-colors">Services</a>
+                <a href="#interactive-demo" class="hover:text-cyan-400 transition-colors">RAG Engine</a>
+                <a href="#consultancy" class="hover:text-cyan-400 transition-colors">Consultancy</a>
+                <a href="#contact" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2.5 rounded-lg font-semibold transition-all shadow-md shadow-indigo-600/10">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="relative pt-40 pb-24 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        
+        <div class="lg:col-span-7 space-y-6 z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-xs font-semibold text-indigo-300 uppercase tracking-wider">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span> Next-Gen NLP Architecture
+            </div>
+            <h1 class="heading-font text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.1]">
+                Intelligence Engineered for <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">Massive Scale</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-xl leading-relaxed">
+                NexisAiLab architects robust, production-grade Retrieval-Augmented Generation (RAG) models, custom software solutions, and elite IT consultancy to integrate AI directly into your secure core infrastructure.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+                <a href="#interactive-demo" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-6 py-3.5 rounded-lg transition-all shadow-lg shadow-cyan-500/20">Launch RAG Simulator</a>
+                <a href="#services" class="border border-slate-700 hover:border-slate-500 text-white font-medium px-6 py-3.5 rounded-lg transition-all">Explore Engineering Services</a>
+            </div>
+        </div>
+        
+        <div class="lg:col-span-5 z-10 w-full">
+            <div class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden shadow-2xl backdrop-blur-sm">
+                <div class="bg-slate-950/60 px-4 py-3 border-b border-slate-800/80 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-rose-500/40"></span>
+                        <span class="w-3 h-3 rounded-full bg-amber-500/40"></span>
+                        <span class="w-3 h-3 rounded-full bg-emerald-500/40"></span>
+                    </div>
+                    <span class="text-xs font-mono text-slate-500 tracking-wider">nexis_rag_pipeline.py</span>
+                </div>
+                <div class="p-6 font-mono text-xs sm:text-sm text-slate-400 overflow-x-auto leading-relaxed whitespace-pre">
+<span class="text-indigo-400">import</span> nexis_ai_lab <span class="text-indigo-400">as</span> nexis
+
+<span class="text-slate-500"># Ingest structured & unstructured enterprise data</span>
+pipeline = nexis.RAGPipeline(
+    vector_db=<span class="text-emerald-400">"qdrant"</span>,
+    embedding_model=<span class="text-emerald-400">"nexis-embed-v2"</span>
+)
+pipeline.ingest(source=<span class="text-emerald-400">"/secure/corporate_docs/"</span>)
+
+<span class="text-slate-500"># Query system with contextual validation layer</span>
+response = pipeline.query(
+    prompt=<span class="text-emerald-400">"Analyze historical system latencies."</span>,
+    temperature=<span class="text-cyan-400">0.0</span>,
+    verify_citations=<span class="text-cyan-400">True</span>
+)
+
+print(response.grounded_output)</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 border-t border-slate-900 bg-slate-950/40 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-white">Full-Stack Enterprise Offerings</h2>
+                <p class="text-slate-400">We don't just wrap public APIs. We build custom backend architectures, run system-wide optimizations, and consult on specialized workflows.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700/80 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center mb-6 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 12h9M7.5 15h9M7.5 18h3.75M4.875 3.75h14.25a2.25 2.25 0 0 1 2.25 2.25v14.25a2.25 2.25 0 0 1-2.25 2.25H4.875A2.25 2.25 0 0 1 2.625 20.25V6.001c0-1.243 1.007-2.25 2.25-2.25Z" /></svg>
+                    </div>
+                    <h3 class="heading-font text-xl font-bold text-white mb-3">Custom RAG Pipelines</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Connect complex corporate knowledge assets directly to open-weights or proprietary language models. Built using custom semantic chunking algorithms to remove hallucinations completely.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700/80 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center justify-center mb-6 group-hover:bg-indigo-500 group-hover:text-white transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75 16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z" /></svg>
+                    </div>
+                    <h3 class="heading-font text-xl font-bold text-white mb-3">Custom Software Dev</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        End-to-end engineering of backend architectures, scalable data processing nodes, and database caching schemes. We build with clear architectural tracking for complete system auditing.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700/80 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center mb-6 group-hover:bg-purple-500 group-hover:text-white transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.03 0 1.9.693 2.166 1.638m-7.377 0A48.536 48.536 0 0 1 12 3m0 0c2.917 0 5.747.294 8.5.862m-21 10.398c0-.552.448-1 1-1h6.25a1 1 0 0 1 1 1v3.83a1 1 0 0 1-1 1H2.5a1 1 0 0 1-1-1v-3.83Z" /></svg>
+                    </div>
+                    <h3 class="heading-font text-xl font-bold text-white mb-3">Enterprise IT Consultancy</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Strategic tech stack mapping, cloud infrastructure migration auditing, performance bottleneck analysis, and data access layer security planning tailored specifically for AI integrations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interactive-demo" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+            <h2 class="heading-font text-3xl font-bold text-white">Live RAG Pipeline Explorer</h2>
+            <p class="text-slate-400 text-sm">Interact with this simplified architectural model to see how our software transforms system data queries into contextual facts.</p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl grid grid-cols-1 md:grid-cols-12 min-h-[400px]">
+            <div class="md:col-span-5 p-6 bg-slate-950/50 border-r border-slate-800 flex flex-col justify-between gap-6">
+                <div class="space-y-4">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">1. Select Context Document</label>
+                    <select id="docSelect" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-white focus:outline-none focus:border-cyan-400">
+                        <option value="system_logs">System Log: Main Frame Lag Incident</option>
+                        <option value="db_schema">Database Architecture Standard Operating Procedure</option>
+                    </select>
+
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 pt-2">2. User System Prompt</label>
+                    <input type="text" id="userQuery" readonly class="w-full bg-slate-900/60 border border-slate-800 rounded-lg p-3 text-sm text-slate-400 cursor-not-allowed" value="What caused the recent system lag spike?">
+                </div>
+
+                <button onclick="runDemoPipeline()" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 px-4 rounded-lg transition-all shadow-md shadow-indigo-600/20 tracking-wide text-sm cursor-pointer">
+                    Execute RAG Search
+                </button>
+            </div>
+
+            <div class="md:col-span-7 p-6 flex flex-col gap-4 font-mono text-xs">
+                <div class="flex-1 space-y-4">
+                    <div>
+                        <div class="text-slate-500 font-bold mb-1">// VECTOR RETRIEVAL STAGE</div>
+                        <div id="retrievalOutput" class="bg-slate-950 p-3 rounded border border-slate-800 text-slate-400 min-h-[60px]">
+                            Awaiting execution pipeline trigger...
+                        </div>
+                    </div>
+                    <div>
+                        <div class="text-slate-500 font-bold mb-1">// GENERATED SYNTHESIS (GROUNDED BY CONTEXT)</div>
+                        <div id="llmOutput" class="bg-slate-950 p-3 rounded border border-slate-800 text-slate-300 min-h-[100px] leading-relaxed">
+                            Awaiting context matching...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="consultancy" class="py-24 bg-gradient-to-b from-slate-950/0 to-slate-950/60 border-t border-slate-900">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-8 sm:p-12 shadow-xl backdrop-blur-sm space-y-8">
+                <div class="text-center space-y-3">
+                    <h2 class="heading-font text-3xl font-bold text-white">Initiate Technical Briefing</h2>
+                    <p class="text-slate-400 text-sm">Partner with NexisAiLab for targeted development or deep tech consulting infrastructure design.</p>
+                </div>
+                
+                <form id="contact" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Corporate Email</label>
+                            <input type="email" required class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Primary Need</label>
+                            <select class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors">
+                                <option>Custom NLP / RAG Integration</option>
+                                <option>Enterprise Software Development</option>
+                                <option>Architecture Consultation & Audit</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Project Boundary & Scope Specifications</label>
+                        <textarea rows="4" placeholder="Briefly outline your data access architectures or model performance demands..." class="w-full bg-slate-950 border border-slate-800 focus:border-indigo-500 rounded-lg p-3 text-sm text-white focus:outline-none transition-colors placeholder:text-slate-600"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold py-3.5 px-6 rounded-lg transition-all shadow-lg shadow-indigo-600/10 tracking-wide text-sm cursor-pointer">
+                        Submit Architectural Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-900 py-12 text-center text-xs text-slate-600">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="heading-font font-bold text-slate-400">Nexis<span class="text-cyan-500">AiLab</span></span>
+                <span>&copy; 2026. All Rights Reserved.</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#" class="hover:text-slate-400 transition-colors">Security Architecture (ADR)</a>
+                <a href="#" class="hover:text-slate-400 transition-colors">Terms of Engagement</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const documentsData = {
+            system_logs: {
+                query: "What caused the recent system lag spike?",
+                retrievedChunk: "FOUND MATCH [Index 8824]: 'At 14:22 UTC, high context-window utilization led to cache eviction patterns in memory-node-3b. Purge failure caused memory leakage across database interaction layers.'",
+                synthesizedOutput: "Based on security-indexed logs (Chunk 8824), the system latency spike was generated by high context-window utilization inside memory-node-3b. This caused an unhandled semantic cache eviction, resulting in short-term data leak anomalies over the backend data access layers."
+            },
+            db_schema: {
+                query: "What caused the recent system lag spike?",
+                retrievedChunk: "FOUND MATCH [Index 1024]: 'Standard database schemas mandate that index definitions use localized structural keys. Failure to map indexing patterns results in full row table scans during high concurrent access pipelines.'",
+                synthesizedOutput: "The verified database schema guidelines suggest that while no direct crash logs exist here, missing key indexing structures can trigger heavy full-table row scans. Under heavy load, this pattern results in cascading query latency blocks across the app pipeline."
+            }
+        };
+
+        // Changes input prompt placeholder based on selected dropdown document context
+        document.getElementById('docSelect').addEventListener('change', function(e) {
+            const dataKey = e.target.value;
+            document.getElementById('userQuery').value = documentsData[dataKey].query;
+        });
+
+        // Simulates the operational feedback of the vector search pipeline
+        function runDemoPipeline() {
+            const selectedDocKey = document.getElementById('docSelect').value;
+            const dataSet = documentsData[selectedDocKey];
+            
+            const retrievalContainer = document.getElementById('retrievalOutput');
+            const llmContainer = document.getElementById('llmOutput');
+            
+            retrievalContainer.innerText = "Querying semantic indices... executing similarity vector lookup...";
+            llmContainer.innerText = "Awaiting valid structural context strings...";
+            
+            setTimeout(() => {
+                retrievalContainer.innerHTML = `<span class="text-cyan-400">${dataSet.retrievedChunk}</span>`;
+                setTimeout(() => {
+                    llmContainer.innerHTML = `<span class="text-emerald-400">${dataSet.synthesizedOutput}</span>`;
+                }, 600);
+            }, 800);
+        }
+
+        // Handles demo consultation form events safely
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert("Strategic technical inquiry successfully routed to the NexisAiLab engineering desk.");
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

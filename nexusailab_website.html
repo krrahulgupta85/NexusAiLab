@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusAILab | Enterprise IT Consulting & Software Development</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-grid { background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px); background-size: 30px 30px; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-300 antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- WhatsApp Floating Action Button -->
+    <a href="https://wa.me/917566075002?text=Hello%20NexusAILab,%20I%20am%20interested%20in%20your%20services." 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-emerald-600 text-white p-4 rounded-full shadow-lg hover:bg-emerald-700 transition-all duration-300 hover:scale-105 flex items-center justify-center">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-extrabold text-white tracking-tight">Nexus<span class="text-blue-500">ai</span>Lab</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#services" class="hover:text-blue-400 transition">Services</a>
+                <a href="#work" class="hover:text-blue-400 transition">Our Work</a>
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-md transition text-xs font-bold uppercase tracking-widest">Inquire</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-grid relative">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6">
+                Enterprise <span class="text-blue-500">AI</span> & <br>Software Development
+            </h1>
+            <p class="max-w-2xl mx-auto text-xl text-slate-400 mb-10">We bridge the gap between complex enterprise architecture and the future of artificial intelligence. We build the systems that build businesses.</p>
+            <div class="flex justify-center gap-4">
+                <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-lg font-bold shadow-lg shadow-blue-500/20">Talk to a Consultant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white mb-12 border-l-4 border-blue-500 pl-4">Our Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-950 p-8 rounded-xl border border-slate-800">
+                    <h3 class="text-xl font-bold text-white mb-4">IT Consulting</h3>
+                    <p class="text-sm text-slate-400">Strategic roadmap planning, system architecture, and technology stack optimization to ensure your infrastructure scales.</p>
+                </div>
+                <div class="bg-slate-950 p-8 rounded-xl border border-slate-800">
+                    <h3 class="text-xl font-bold text-white mb-4">Custom Software Dev</h3>
+                    <p class="text-sm text-slate-400">Full-stack engineering using C#, .NET, Python, and Go. We build resilient background systems that never sleep.</p>
+                </div>
+                <div class="bg-slate-950 p-8 rounded-xl border border-slate-800">
+                    <h3 class="text-xl font-bold text-white mb-4">AI Solutions</h3>
+                    <p class="text-sm text-slate-400">Custom LLM training, RAG-based search, and intelligent automation agents integrated directly into your existing data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-slate-900 p-10 rounded-2xl border border-slate-800">
+                <h2 class="text-2xl font-bold text-white mb-6">Start your digital transformation</h2>
+                <form id="contactForm" onsubmit="event.preventDefault(); document.getElementById('contactForm').classList.add('hidden'); document.getElementById('success').classList.remove('hidden');">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <input type="text" placeholder="Name" required class="bg-slate-950 border border-slate-800 p-4 rounded-lg w-full focus:border-blue-500 outline-none">
+                        <input type="email" placeholder="Work Email" required class="bg-slate-950 border border-slate-800 p-4 rounded-lg w-full focus:border-blue-500 outline-none">
+                    </div>
+                    <textarea placeholder="Tell us about your project" required class="w-full bg-slate-950 border border-slate-800 p-4 rounded-lg h-32 mb-6 focus:border-blue-500 outline-none"></textarea>
+                    <button class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-lg transition">Send Message</button>
+                </form>
+                <div id="success" class="hidden text-center py-10 text-emerald-400">
+                    <i class="fa-solid fa-check-circle text-4xl mb-4"></i>
+                    <p class="text-lg">Inquiry received. We'll be in touch soon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-12 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-[10px] uppercase tracking-widest opacity-70">
+                &copy; 2026 NexusAILab. All rights reserved.
+            </div>
+            <div class="text-[10px] uppercase tracking-widest opacity-70">
+                Designed & Developed by <span class="text-white font-bold">Rahul</span> | <span class="text-blue-500 font-bold">NexusAILab</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>
+```
+
+### Why this design hits the "Standard":
+1.  **Agency-Ready:** It puts your name (**Rahul**) and your company (**NexusAILab**) in the footer without being blocked by the WhatsApp icon (which is `fixed`, while the footer is `block`).
+2.  **Conversion Focused:** The homepage immediately explains *what* you do (Consulting + Dev) and gets the user to contact you.
+3.  **Modern UI:** It uses high-contrast text and sleek card borders typical of modern IT service companies. 
+
+**Is there a specific technical detail or case study you want to add to this page before you finalize it?**
